@@ -1,0 +1,18 @@
+.comentario {
+    width: 350px;
+    background: #fff;
+    border: 2px solid #cbcbcb;
+    /* border-radius: 15px; */
+    box-shadow: 0 4px 12px rgba(203, 203, 203, 0.3);
+    overflow: hidden;
+}
+
+.comentario h4 {
+    margin-top: 15px;
+}
+
+.comentario p {
+    margin: 15px;
+    font-size: 14px;
+    text-align: justify;
+}

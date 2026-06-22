@@ -1,0 +1,26 @@
+.aluno {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 15px;
+    width: 350px;
+    height: 200px;
+    border: 2px solid #d7d7d7;
+    border-radius: 15px;
+    background-image: url(../../assets/aluno.png);
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 4px 12px rgba(145, 145, 145, 0.3);
+}
+
+.aluno span {
+    font-weight: 400;
+}
+
+.aprovado {
+    color: #00c300;
+}
+
+.reprovado {
+    color: #ff0000;
+}

@@ -1,0 +1,38 @@
+.tituloLista {
+    display: flex;
+    justify-content: center;
+}
+
+.tituloLista h4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    height: 35px;
+    width: 350px;
+    border-radius: 15px 15px 0 0px;
+    background: #07206b;
+}
+
+.listaUsuarios {
+    display: flex;
+    justify-content: center;
+}
+
+.listaUsuarios ul {
+    border-radius: 15px;
+}
+
+.listaUsuarios li {
+    font-size: 16px;
+    color: #000;
+    height: 30px;
+    width: 350px;
+    list-style-type: none;
+    background: #e6f4fd;
+    border-bottom: 2px solid #8fa9ff;
+}
+    
+.listaUsuarios li:last-child {
+    border-radius: 0 0 15px 15px;
+}

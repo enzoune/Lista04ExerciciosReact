@@ -1,0 +1,38 @@
+.menu {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.menu ul {
+    display: flex;
+    width: 350px;
+    padding: 15px;
+    justify-content: space-evenly;
+    list-style-type: none;
+    background: #9db3cb;
+    border: 2px solid #f0f0f0;
+    border-radius: 15px; 
+    box-shadow: 0 4px 12px rgba(128, 128, 128, 0.3);
+}
+
+.menu ul a {
+    position: relative;
+    color: #000;
+    text-decoration: none;
+}
+
+.menu ul a::after {
+    content: '';
+    width: 0%;
+    height: 3px;
+    left: 0;
+    background: #000;
+    position: absolute;
+    bottom: -5px;
+    transition: all 0.5s ease;
+}
+
+.menu ul a:hover::after {
+    width: 100%;
+}

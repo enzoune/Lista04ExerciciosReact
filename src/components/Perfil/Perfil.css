@@ -1,0 +1,40 @@
+section {
+    display: flex;
+    justify-content: center;
+    color: #000;
+}
+
+.cardPerfil {
+    margin-top: 15px;
+    width: 350px;
+    background: #fff;
+    border: 2px solid #cbcbcb;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(203, 203, 203, 0.3);
+    overflow: hidden;
+}
+
+.imgFundoPerfil {
+    height: 40%;
+    background: #110969;
+}
+
+.cardPerfil img {
+    margin: 15px 0;
+    width: 150px;
+    border-radius: 50%;
+    border: 2px solid #cbcbcb;
+}
+
+.info {
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.cardPerfil .info p {
+    font-size: 14px;
+    /* text-align: justify; */
+    margin-bottom: 15px;
+}

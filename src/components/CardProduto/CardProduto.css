@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.cardProduto {
+    margin-top: 15px;
+    width: 350px;
+    border: 2px solid #f0f0f0;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(128, 128, 128, 0.3);
+    overflow: hidden; /* faz com que tudo que estiver dentro da .cardProduto respeite o arredondamento da borda. */
+}
+
+.img {
+    background: #9db3cb;
+}
+
+.img img {
+    width: 200px;
+}
+
+.cardProduto h4 {
+    color: #0a1929;
+    margin-top: 30px;
+}
+
+.cardProduto p {
+    margin-top: 4px;
+    font-size: 14px;
+    text-align: justify;
+    margin: 15px;
+}
+
+.compra {
+    display: flex;
+    align-items: center;
+    margin: 15px;
+}
+
+.compra p {
+    position: absolute;
+    color: #0a1929;
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.compra .btn {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.compra .btn button {
+    color: #0a1929;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 12px;
+    border: 2px solid #0a1929;
+    border-radius: 15px;
+    background: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.compra button:hover {
+    color: #fff;
+    background: #0a1929;
+}
